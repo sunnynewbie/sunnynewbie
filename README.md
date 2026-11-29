@@ -1,5 +1,5 @@
 # 💫 About Me:
-🔭 I’m currently working on ionic framwork project<br>👯 <br>🤝 I’m looking for help with ionic and angular<br>🌱 I’m currently learning angular js<br>💬 Ask me about flutter<br>⚡ Fun fact i am not so good developer.
+💬 Ask me about flutter<br>⚡ Fun fact i am good developer.
 
 
 # 💻 Tech Stack:
